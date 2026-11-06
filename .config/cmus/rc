@@ -1,1 +1,4 @@
+clear
+add ~/Music/
+update-cache -f
 colorscheme dracula
