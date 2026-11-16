@@ -96,10 +96,13 @@ alias weather2="curl v2.wttr.in/Sao+Jose+dos+Campos?n"
 
 alias password="keepassxc-cli open ~/passdb.kdbx "
 alias password_copy="keepassxc-cli clip  ~/passdb.kdbx "
-alias pwcp="keepassxc-cli clip  ~/passdb.kdbx "
 alias password_find="keepassxc-cli search ~/passdb.kdbx "
 alias password_search=password_find
 alias password_show="keepassxc-cli show ~/passdb.kdbx "
+alias pwcp=password_copy
+alias pw_copy=password_copy
+alias pw_search=password_search
+alias pw_show=password_show
 
 alias pdfreader="zathura"
 alias pdfviewer="zathura"
