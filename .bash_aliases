@@ -107,6 +107,8 @@ alias pw_show=password_show
 alias pdfreader="zathura"
 alias pdfviewer="zathura"
 
+alias imgviewer="pix"
+
 # TODO: Get the radio station name!
 alias music="cmus"
 alias radio_jazzblues="echo 'Reduce volume!'; cdown 4; mpv --cache=auto     http://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3"
